@@ -1,0 +1,68 @@
+---
+references:
+- id: schick2008
+  _eprint: https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1461-0248.2008.01249.x:
+    \_eprint
+  accessed: "16:05:10"
+  author:
+  - family: Schick
+    given: Robert S.
+  - family: Loarie
+    given: Scott R.
+  - family: Colchero
+    given: Fernando
+  - family: Best
+    given: Benjamin D.
+  - family: Boustany
+    given: Andre
+  - family: Conde
+    given: Dalia A.
+  - family: Halpin
+    given: Patrick N.
+  - family: Joppa
+    given: Lucas N.
+  - family: McClellan
+    given: Catherine M.
+  - family: Clark
+    given: James S.
+  container-title: Ecology Letters
+  DOI: "https://doi.org/10.1111/j.1461-0248.2008.01249.x"
+  ISSN: 1461-0248
+  issue: 12
+  issued: 2008
+  key: Q3GQKMMX
+  language: en
+  libraryID: 1
+  note: "\\_eprint:
+    https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1461-0248.2008.01249.x"
+  page: 1338-1350
+  providerKey: 2509FBBE-5BB0-44C4-B119-6083A81ED673
+  rights: © 2008 Blackwell Publishing Ltd/CNRS
+  source: Wiley Online Library
+  title: "Understanding movement data and movement processes: current
+    and emerging directions"
+  title-short: Understanding movement data and movement processes
+  type: article-journal
+  URL: "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1461-0248.2008.01249.x"
+  volume: 11
+- id: baumgartner2025
+  accessed: "15:45:22"
+  author:
+  - family: Baumgartner
+    given: Mark
+  container-title: Endangered Species Research
+  DOI: 10.3354/esr01432
+  ISSN: 1613-4796, 1863-5407
+  issued: 2025-08-14
+  key: J4FZHZHN
+  language: en
+  libraryID: 1
+  page: 413-430
+  providerKey: 2509FBBE-5BB0-44C4-B119-6083A81ED673
+  source: www.int-res.com
+  title: Efficacy of real-time passive acoustic monitoring near wind
+    energy industrial activities for mitigating risks to right whales
+  type: article-journal
+  URL: "https://www.int-res.com/abstracts/esr/v57/esr01432"
+  volume: 57
+...
