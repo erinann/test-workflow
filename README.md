@@ -3,8 +3,6 @@
 
 ## Common Name (_Genus species_)
 
-Test of new account. 
-
 This repository supports the development, co-authoring, and version tracking for the !Insert Common Name! marine mammal stock assessment report(s) authored at the NOAA Fisheries Alaska Fisheries Science Center's Marine Mammal Laboratory.
 
 ## Repository Structure
